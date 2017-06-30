@@ -18,3 +18,4 @@ Code built on LabVIEW 2016.
 **BNL Hardware:**
 - Camera: Basler ac3800-um, connected to Aerotech server computer via USB3.0 
 - XYZ stage: Aerotech Pro225LM 
+![Optical configuration @BNL](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/BNL_CAM_LabeledOptics.JPG?raw=true)
