@@ -1,0 +1,1 @@
+![Stave assembly code design philosophy](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/StaveAssemblyCodePhilosophy.png?raw=true)
