@@ -1,6 +1,5 @@
 * [Home](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki) 
-* [Code Philosophy](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Code-Philosophy)
-* Code overview 
+* [Code Philosophy & Structure](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Code-Philosophy) 
 * [Calibration Methods](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Calibration-Methods)
     * Camera calibration 
         * Operating height
