@@ -1,1 +1,3 @@
 ![Stave assembly code design philosophy](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/StaveAssemblyCodePhilosophy.png?raw=true)
+
+This code is designed to integrate an Aerotech XYZ stage and a camera into a single Stave Assembly System. It operates in three distinct phases: Calibration, Module Placement, and Final Survey. Each phase further subdivides into its substeps, to simplify both code development and maintenance. Its modular nature allows independent testing of each step, and quick replacement of a step as we create improved versions. The code aims to guide users through the stave assembly process, and to track the progress of the current stave's construction. 
