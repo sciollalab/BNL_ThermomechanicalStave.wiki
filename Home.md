@@ -7,6 +7,8 @@ The purpose of this LabVIEW code is to assemble staves from their constituent st
 
 Code built on LabVIEW 2016.
 
+NB - Code will run LV2016 and later. Development is not backwards compatible - meaning development in LV2017 will not compile on a computer running LV2016. Your system must have a release of LV at least as recent as the release in which the code was written. 
+
 **Required LabVIEW software packages**
 
 - LabVIEW Full Development System
