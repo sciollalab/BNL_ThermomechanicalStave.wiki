@@ -61,17 +61,11 @@ The histogram displays the distribution of detected strip pitches.
 
 **Conversion Method** is set to _Signal Fit, Left to Right_ by default.
 
-	Signal Fit, Left to Right: 	Fastest and most accurate under a wide range of conditions.
-					Can handle skew angles up to 45 degrees.
-					Not heavily influenced by the presence of small irregularities.
+* 	Signal Fit, Left to Right: 	Fastest and most accurate under a wide range of conditions.  Can handle skew angles up to 45 degrees.  Not heavily influenced by the presence of small irregularities.
 
-	Strip Centers:			Slower and less accurate.  Included as a cross-check.
-					Can handle skew angles up to 45 degrees.
-					Dust or other irregularities in the image can increase error.
+* 	Strip Centers:			Slower and less accurate.  Included as a cross-check.  Can handle skew angles up to 45 degrees.  Dust or other irregularities in the image can increase error.
 
-	Projection + Signal Fit:	Extremely fast.  Included as a cross-check.
-					Should not be used with heavily skewed images.
-					Does not return associated uncertainties (N=1)
+* 	Projection + Signal Fit:	Extremely fast.  Included as a cross-check.  Should not be used with heavily skewed images.  Does not return associated uncertainties (N=1).
 
 **Strip Pitch** is set to _74.5_ microns by default.  This value is a wired input and can be changed according to module specifications.
 
