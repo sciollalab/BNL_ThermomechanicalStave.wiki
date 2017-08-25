@@ -1,7 +1,8 @@
-FAST PIXEL TO MICRON### 
 Primary Author: Catherine Nicoloff (cnicolof@wellesley.edu)
 
-Core concept:  Using regular features found on the silicon modules, we can convert from a camera distance (pixels) to a real world distance (microns).
+# Core concept:  
+
+Using regular features found on the silicon modules, we can convert from a camera distance (pixels) to a real world distance (microns).
 
 -----
 Definitions: 
