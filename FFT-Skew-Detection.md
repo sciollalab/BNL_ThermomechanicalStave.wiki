@@ -51,15 +51,15 @@ Uses Find Objects to look for the characteristic dots created by the 2D FFT.
 
 **Settings** controls how Find Objects detects these dots.
 
-> 	Objects:				Set to Bright Objects by default.
-> 	Threshold: 				Set to 128 by default.
-> 	Ignore Objects touching Image Borders:	ON by default.
-> 	Fill Holes within Objects:		OFF by default.
-> 	Minimum Object Size:			ON by default, 2 pixels.
-> 	Maximum Object Size:			OFF by default, 100 pixels.
-> 	Show Search Area:			OFF by default.
-> 	Show Center:				ON by default.
-> 	Show Bounding Box:			ON by default.
+*  	Objects:				Set to Bright Objects by default.
+*  	Threshold: 				Set to 128 by default.
+*  	Ignore Objects touching Image Borders:	ON by default.
+*  	Fill Holes within Objects:		OFF by default.
+*  	Minimum Object Size:			ON by default, 2 pixels.
+*  	Maximum Object Size:			OFF by default, 100 pixels.
+*  	Show Search Area:			OFF by default.
+*  	Show Center:				ON by default.
+*  	Show Bounding Box:			ON by default.
 
 * Fit Line tab:  Attempts to get the best fit line to the set of objects detected by Find Objects.  This line is then used to calculate the skew angle and associated uncertainty.
 
