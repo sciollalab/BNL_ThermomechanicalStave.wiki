@@ -23,32 +23,43 @@ This SubVI can also be run in stand-alone mode for testing by specifying a stati
 
 Displays the image that is being used for the skew detection.  
 
-If Refnum In is wired, the image displayed will be the input image.  This will ordinarily be wired to accept a single frame from the camera.
+If **Refnum In** is wired, the image displayed will be the input image.  This will ordinarily be wired to accept a single frame from the camera.
 
-If Refnum In is blank and File Path is valid, the VI will attempt to use the specified static image.  This is useful for unit testing and debugging.
+If Refnum In is blank and **File Path** is valid, the VI will attempt to use the specified static image.  This is useful for unit testing and debugging.
 
-* FFT tab:  Displays the magnitude spectrum of a 2D fast fourier transform applied to the original image.  
+### FFT tab:  
 
-* Zoom tab:  Programmatically zooms in on the center of the 2D fast fourier transform.
+Displays the magnitude spectrum of a 2D fast fourier transform applied to the original image.  
 
-FFT Zoom is set to 1.5x by default.  Higher zoom values can help if the objects need to be larger for the Find Objects step.  Lower zoom values can help to bring more objects into view, which can improve the Fit Line accuracy.
+### Zoom tab:  
 
-* Capture FFT Spectrum tab:  Due to a peculiarity in LabVIEW, it is not possible to use Find Objects on a complex image.  To get around this, a screenshot is made of the image in the Zoom tab and saved to disk as a JPEG.
+Programmatically zooms in on the center of the 2D fast fourier transform.
 
-* Load as U8 tab:  The saved JPEG is then reloaded as a U8 image.
+**FFT Zoom** is set to _1.5_ by default.  Higher zoom values can help if the objects need to be larger for the Find Objects step.  Lower zoom values can help to bring more objects into view, which can improve the Fit Line accuracy.
 
-* Find Objects tab:  Uses Find Objects to look for the characteristic dots created by the 2D FFT.
+### Capture FFT Spectrum tab:  
 
-Settings controls how Find Objects detects these dots.
-	Objects:				Set to Bright Objects by default.
-	Threshold: 				Set to 128 by default.
-	Ignore Objects touching Image Borders:	ON by default.
-	Fill Holes within Objects:		OFF by default.
-	Minimum Object Size:			ON by default, 2 pixels.
-	Maximum Object Size:			OFF by default, 100 pixels.
-	Show Search Area:			OFF by default.
-	Show Center:				ON by default.
-	Show Bounding Box:			ON by default.
+Due to a peculiarity in LabVIEW, it is not possible to use Find Objects on a complex image.  To get around this, a screenshot is made of the image in the Zoom tab and saved to disk as a JPEG.
+
+### Load as U8 tab:  
+
+The saved JPEG is then reloaded as a U8 image.
+
+### Find Objects tab:  
+
+Uses Find Objects to look for the characteristic dots created by the 2D FFT.
+
+**Settings** controls how Find Objects detects these dots.
+
+`	Objects:				Set to Bright Objects by default.`
+	`Threshold: 				Set to 128 by default.`
+	`Ignore Objects touching Image Borders:	ON by default.`
+	`Fill Holes within Objects:		OFF by default.`
+	`Minimum Object Size:			ON by default, 2 pixels.`
+	`Maximum Object Size:			OFF by default, 100 pixels.`
+	`Show Search Area:			OFF by default.`
+	`Show Center:				ON by default.`
+	`Show Bounding Box:			ON by default.`
 
 * Fit Line tab:  Attempts to get the best fit line to the set of objects detected by Find Objects.  This line is then used to calculate the skew angle and associated uncertainty.
 
