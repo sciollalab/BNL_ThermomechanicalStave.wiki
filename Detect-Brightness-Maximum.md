@@ -7,7 +7,7 @@ Using the brightest spot in the field of view and a progression of thresholds, a
 -----
 ## Design Philosophy:  
 
-This VI should work correctly under normal conditions with little input or configuration from the user. 
+This VI may require occasional configuration from the user for best performance.
 
 If necessary, this SubVI can be opened during operation to display several tabs of debugging information as well as editable parameters.
 
