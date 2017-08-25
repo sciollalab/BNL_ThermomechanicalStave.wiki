@@ -21,27 +21,37 @@ This SubVI can also be run in stand-alone mode for testing by specifying a stati
 -----
 ## Structure:
 
-### Original Image tab:  Displays the image that is being used for the pixel to micron conversion.  
+### Original Image tab:  
+
+Displays the image that is being used for the pixel to micron conversion.  
 
 If Refnum In is wired, the image displayed will be the input image.  This will ordinarily be wired to accept a single frame from the camera.
 
 If Refnum In is blank and File Path is valid, the VI will attempt to use the specified static image.  This is useful for unit testing and debugging.
 
-### Cropped Image tab:  Displays a square cropped region from the center of the given image.  The center of the image is chosen to reduce the influence of any systematic effects such as irregular lighting or spherical aberrations caused by the camera lens.
+### Cropped Image tab:  
+
+Displays a square cropped region from the center of the given image.  The center of the image is chosen to reduce the influence of any systematic effects such as irregular lighting or spherical aberrations caused by the camera lens.
 
 Crop Size is set by default to 1000.  This can be changed by the end user if necessary.
 
-### Local Threshold tab:  Displays the cropped image region after processing and thresholding.
+### Local Threshold tab:  
+
+Displays the cropped image region after processing and thresholding.
 
 Erosion + Dilation is OFF by default.  If enabled, it will perform an erosion followed by a dilation seven times.  This can be useful in some circumstances to reduce single pixel noise.
 
 Gaussian Blur is OFF by default.  The default kernel size for the blur is 3.  It can be set to 3, 5, or 7.  This can help clean up CCD noise before thresholding and reduce the uncertainty on the final value.
 
-### Skew Angle tab:  Displays the results of FFT Skew Detection, which is used to correct the pixel to micron conversion.  FFT Angle (Rad) and FFT Error (Rad) are wired as outputs.
+### Skew Angle tab:  
+
+Displays the results of FFT Skew Detection, which is used to correct the pixel to micron conversion.  FFT Angle (Rad) and FFT Error (Rad) are wired as outputs.
 
 Use Threshold is ON by default.  This sends the image displayed in the Local Threshold tab to the skew detection VI.  Using the thresholded image generally results in more accurate skew detection.  If turned off, it will send the image displayed in the Cropped Image tab instead.
 
-### Strip Pitch Histogram tab:  Displays the results of the pixel to micron conversion.
+### Strip Pitch Histogram tab:  
+
+Displays the results of the pixel to micron conversion.
 
 The histogram displays the distribution of detected strip pitches.
 
