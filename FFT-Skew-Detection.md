@@ -66,15 +66,13 @@ Uses Find Objects to look for the characteristic dots created by the 2D FFT.
 Attempts to get the best fit line to the set of objects detected by Find Objects.  This line is then used to calculate the skew angle and associated uncertainty.
 
 * 	Minimum Score:	Controls how perfect the line fit should be.  Set to 950 out of 1000 by default.
+
 * 	Pixel Radius:	Specifies the neighborhood pixel relationship for the initial subset of points being used.  Set to 2 by default.
 
 * 	Fit Line:	Displays the line fit.  This image is wired as an output.
 
-* 	Skew Angle (0 to 180 Degrees):	Returns an angle from the first and second quadrants.
-* 					These angles are wired as outputs.
+* 	Skew Angle (0 to 180 Degrees):	Returns an angle from the first and second quadrants.  These angles are wired as outputs.
 
-* 	Skew Angle (90 to -90 Degrees):	Returns an angle from the first and fourth quadrants.
-* 					These angles are wired as outputs.
+* 	Skew Angle (90 to -90 Degrees):	Returns an angle from the first and fourth quadrants.  These angles are wired as outputs.
 
-* 	Error:				Returns the associated uncertainties for each angle.
-* 					These errors are wired as outputs.
+* 	Error:				Returns the associated uncertainties for each angle.  These errors are wired as outputs.
