@@ -1,7 +1,14 @@
-![Stave assembly code design philosophy](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/StaveAssemblyCodePhilosophy.png?raw=true)
+## Motivation
+The goal of this project is to guide users through Inner Tracker (ITk) stave construction. While LabVIEW prefers monitoring functions, facilitated by its parallelizing structure, construction is an inherently ordered process. Given this motivation, it is sensible to coordinate the system's efforts. The code is designed to pass information from monitoring loops (camera feed, XYZ stage, temperature/environmental conditions in the Lab) to the sequential steps facilitated by the user. 
+
+![Sequential nature of construction poses challenge for LabVIEW's native behavior.](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/DesignPhilosophy/BuildTMStave_CodeDesign.016.jpeg?raw=true)
 
 ## Philosophy
 This code is designed to integrate an Aerotech XYZ stage and a camera into a single Stave Assembly System. It operates in three distinct phases: [Calibration](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/0_Calibration), [Module Placement](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/1_ModulePlacement), and [Final Survey](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/2_Survey). Each phase further subdivides into its substeps, to simplify both code development and maintenance. Its modular nature allows independent testing of each step, and quick replacement of a step as we create improved versions. In general, the code aims to guide users through the stave assembly process, and to track the progress of the current stave's construction.
+
+---
+
+![Stave assembly code design philosophy](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/DesignPhilosophy/BuildTMStave_CodeDesign.017.jpeg?raw=true)
 
 ## Structure
 The tree level directory of the code contains:
