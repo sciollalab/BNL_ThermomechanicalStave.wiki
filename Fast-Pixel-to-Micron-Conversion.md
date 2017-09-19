@@ -1,5 +1,10 @@
 Primary Author: Catherine Nicoloff (cnicolof@wellesley.edu)
 
+## Motivation
+![Motivation](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/0_Calibration/Camera/PixMicron/BuildTMStave_Camera-pixelmicron.031.jpeg?raw=true)
+
+-----
+
 ## Core concept:  
 
 Using regular features found on the silicon modules, we can convert from a camera distance (pixels) to a real world distance (microns).
@@ -17,6 +22,11 @@ This VI should work correctly under normal conditions with little input or confi
 If necessary, this SubVI can be opened during operation to display several tabs of debugging information as well as editable parameters.
 
 This SubVI can also be run in stand-alone mode for testing by specifying a static image file to load from disk, provided no input image refnum is supplied.
+
+-----
+## Approach: 
+
+![Approach](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/0_Calibration/Camera/PixMicron/BuildTMStave_Camera-pixelmicron.032.jpeg?raw=true)
 
 -----
 ## Structure:
@@ -54,6 +64,7 @@ Displays the results of FFT Skew Detection, which is used to correct the pixel t
 Displays the results of the pixel to micron conversion.
 
 The histogram displays the distribution of detected strip pitches.
+![Example pitch result in pixels](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/0_Calibration/Camera/PixMicron/BuildTMStave_Camera-pixelmicron.033.jpeg?raw=true)
 
 **Absolute Constraints** are _OFF_ by default.  Values beneath Min Value or above Max Value are discarded from the distribution.  Using these constraints judiciously can help improve the final conversion value and reduce the error on that calculation.
 
