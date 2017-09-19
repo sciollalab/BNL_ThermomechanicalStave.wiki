@@ -10,10 +10,13 @@ The camera's vignette allows us to assess the optical axis' alignment quality, s
 
 ### Version 2
 1. [Optical alignment check](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Detect-Brightness-Maximum) facilitated by determining the brightest part of the image and then assessing its eccentricity. The user can either run this VI independently, or run it through the visual inspection tool in Utils/Standalone, [ContinousStageAndCameraV2](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Utils/Standalone/ContinousCameraStageV2.vi).
-2. 
+2. [Camera height](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Determine-Camera-Height-(v2)) calibration hinged on the standard deviation of the intensity in the image.
+3. [Pixel-to-micron conversion](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Fast-Pixel-to-Micron-Conversion) leverages the regularity the strips to extract the strip pitch in pixels, which can then be compared to the known pitch in microns. 
 
 ### Version 1
-
+1. Users could test the optical alignment quality via ContinuousStageAndCamera by examining the vignetting directly. There were no assistive procedures in the first version of the code.
+2. [Camera height](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Determine-Camera-Height-(v1)) calibration depended on the measured edge length of the dark-light transition in the circular fiducial marks on the bus tape. 
+3. [Pixel-to-micron conversion](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Pixel-to-Micron-Conversion-with-Geometric-Matching) used a geometric match to a template of strips of a known conversion. The geometric match could scale and rotate, and by applying the same scale and rotation to the template's conversion, we could extract the pixel-to-micron conversion. 
 
 ---
 ## Stave basis calibration 
