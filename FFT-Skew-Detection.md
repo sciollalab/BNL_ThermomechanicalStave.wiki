@@ -1,5 +1,8 @@
 Primary Author: Catherine Nicoloff (cnicolof@wellesley.edu)
 
+![Skew angle illustration](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/0_Calibration/Camera/PixMicron/Skew_Angle.png?raw=true)
+
+
 ## Core concept:  
 
 Given an image containing a periodic, repeating pattern, fast fourier transform can be used to detect the angle of skew.
