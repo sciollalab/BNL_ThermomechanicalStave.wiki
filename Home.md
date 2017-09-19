@@ -22,4 +22,8 @@ NB - Code will run LV2016 and later. Development is not backwards compatible - m
 **BNL Hardware:**
 - Camera: Basler ac3800-um, connected to Aerotech server computer via USB3.0 
 - XYZ stage: Aerotech Pro225LM 
-![Optical configuration @BNL](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/BNL_CAM_LabeledOptics.JPG?raw=true)
+
+![BNL stave assembly setup](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/Hardware/BuildTMStave_bnlhw.014.jpeg?raw=true)
+![BNL stave assembly setup close up](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/Hardware/BuildTMStave_bnlhw.015.jpeg?raw=true)
+![Optical configuration @BNL](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/Hardware/BNL_CAM_LabeledOptics.jpeg?raw=true)
+![Advised optical configuration, Thor Labs](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/Hardware/IMG_9622.GIF?raw=true)
