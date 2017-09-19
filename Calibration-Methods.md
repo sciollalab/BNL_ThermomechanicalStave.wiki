@@ -1,3 +1,9 @@
+## XYZ stage calibration
+The stage auto-calibrates, as long as you run the "homing" cycle the each time you turn on the stage controller and camera. Aerotech has many resources on the homing cycles and its consequences [here](http://blog.aerotechmotioncontrol.com/tag/homing/). Each axis tracks out to its mechanical stop and then back to its centre. Axes must be enabled in order to move. While it is possible to disable the axis after each move completes, this is not recommended. Disabling an axis halts the current flow to that axis, allowing it to float freely and thus casting doubt on the stage's true position. It is important to note that we can still read out accurately the stage's position while the axis is disabled; that position will just change in time based on environmental factors, as shown in the plot. 
+![Enabling axes stops them from wandering due to environmental factors.](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/0_Calibration/XYZStage/X-axis-stage-enable-disable.png?raw=true)
+
+---
+
 ## Camera calibration 
 Camera calibration consists of three stages: 
 1. Checking optical axis alignment
