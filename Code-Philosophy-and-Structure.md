@@ -23,8 +23,10 @@ The tree level directory of the code contains:
 * [Aerotech Libraries](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/AerotechLibraries) subdirectory, which contains the set of LabVIEW libraries provided by the Aerotech company for use with the BNL XYZ stage. ****Please replace these libraries with the set specific to your stage in your own instance of the code.****
 * [Documentation](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Documentation) subdirectory, containing information about the code, how to use it, and how to modify it
 * [Utils](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Utils) subdirectory, a useful catchall for commonly used tools that may not truly belong to a particular phase. This subdirectory is further broken down.
+     * [Camera vignetting](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Utils/Camera_Vignetting) contains tools to analyze the camera vignetting for assessing the quality of the optical axis alignment.
      * [ConfigurationFilesAndTemplates](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Utils/ConfigurationFiles_and_Templates)
-     * [Enum_TypeDefinitions](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Utils/Enum_TypeDefinitions)
-     * [Lighting](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Utils/Lighting)
-     * [Standalone](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Utils/Standalone)
-     * [TextReports](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Utils/TextReports)
+     * [Controls](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Utils/Controls) contains the custom front panel controls. It contains specific directories for controls for the XYZ stage and enums. 
+     * [Lighting_and_Temperature](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Utils/Lighting_and_Temperature) contains VIs for both GPIB- and Arduino-based lighting and temperature controls. v1 of the code is entirely built on GPIB technology, while Arduino-based control of the lights and temperature collection is introduced (and integrated into the code) after version 2.0. 
+     * [Miscellaneous](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Utils/Miscellaneous) holds assorted other functions, including some legacy code.
+     * [Standalone](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Utils/Standalone) is the directory for various assistant codes for visual inspections, specific tests, or recalculating positions based on calibration. They are treated in more detail [here](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Standalone-Tools). 
+     * [TextReports](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Utils/TextReports) contains subVIs associated with producing text files.
