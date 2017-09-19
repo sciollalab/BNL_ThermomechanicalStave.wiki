@@ -19,5 +19,5 @@ The camera's vignette allows us to assess the optical axis' alignment quality, s
 3. [Pixel-to-micron conversion](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Pixel-to-Micron-Conversion-with-Geometric-Matching) used a geometric match to a template of strips of a known conversion. The geometric match could scale and rotate, and by applying the same scale and rotation to the template's conversion, we could extract the pixel-to-micron conversion. 
 
 ---
-## Stave basis calibration 
+## Stave-stage basis calibration 
 Calibrating the stave-stage basis transformation requires that we determine the stave's origin in XYZ stage coordinates and the angle of the stave with respect to the stage's x axis. The approach consists of locating several characteristics of the stave along a line (either locking points or bus tape fiducial circles), and running a fit to those positions to determine the origin and angle. 
