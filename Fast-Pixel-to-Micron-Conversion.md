@@ -55,7 +55,7 @@ Displays the cropped image region after processing and thresholding.
 
 ### Skew Angle tab:  
 
-Displays the results of FFT Skew Detection, which is used to correct the pixel to micron conversion.  FFT Angle (Rad) and FFT Error (Rad) are wired as outputs.
+Displays the results of [FFT Skew Detection](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/FFT-Skew-Detection), which is used to correct the pixel to micron conversion.  FFT Angle (Rad) and FFT Error (Rad) are wired as outputs.
 
 **Use Threshold** is _ON_ by default.  This sends the image displayed in the Local Threshold tab to the skew detection VI.  Using the thresholded image generally results in more accurate skew detection.  If turned off, it will send the image displayed in the Cropped Image tab instead.
 
@@ -82,4 +82,4 @@ The histogram displays the distribution of detected strip pitches.
 
 **Microns/Pixel** is the uncorrected pixel to micron conversion value along with its associated Error value.  These values are wired as outputs.
 
-**Microns/Pixel (Corrected)** is the pixel to micron conversion value after correction for the skew angle along with its associated Error value.  These values are wired as outputs.
+**Microns/Pixel (Corrected)** is the pixel to micron conversion value after correction for the [skew angle](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/FFT-Skew-Detection) along with its associated Error value.  These values are wired as outputs.
