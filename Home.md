@@ -5,7 +5,7 @@ Authors: L. Bergsten, P. Bhattarai, A. Garcia, H. Herde, R. Liu, C. Nicoloff, G.
 
 ---
 
-Welcome to the BNL_ThermomechanicalStave wiki! This is one of several documentation approaches. 
+Welcome to the BNL_ThermomechanicalStave wiki! This is one of several documentation approaches. Please note that the code itself is connected to this wiki through the "Detailed Help" feature in some of the custom VIs' _Context Help_.
 
 The purpose of this LabVIEW code is to assemble staves from their constituent stave cores and modules at Brookhaven National Laboratory (BNL). The code operates an XYZ stage and camera, running calibration, placement, and final survey phases, to coordinate mounting modules on the stave core. We group tasks thematically to smooth and organize the user's workflow. The code is also modular to facilitate step-oriented development and optimization. Each component is intended to operate in both standalone and integrated modes. The code automatically tracks the completion status of the current stave.
 
