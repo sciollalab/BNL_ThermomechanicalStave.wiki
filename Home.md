@@ -22,6 +22,7 @@ NB - Code will run LV2016 and later. Development is not backwards compatible - m
 **BNL Hardware:**
 - Camera: Basler ac3800-um, connected to Aerotech server computer via USB3.0 
 - XYZ stage: Aerotech Pro225LM 
+- Arduino-mediated circuitry for illumination (primary and spotlight LEDs) and room temperature monitoring (thermistor circuit). Details on the circuit available ![here](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Documentation/ArduinoControl--Lights_TempMonitoring). Coordinating code available ![here](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Utils/Lighting_and_Temperature/ArduinoLT-LightSwitches_and_TemperatureMonitoring)
 
 ![BNL stave assembly setup](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/Hardware/BuildTMStave_bnlhw.014.jpeg?raw=true)
 ![BNL stave assembly setup close up](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/Hardware/BuildTMStave_bnlhw.015.jpeg?raw=true)
