@@ -18,7 +18,7 @@ This page collects links for presentations given on the Stave Assembly
 | 06-02 | Gerrit van Nieuwenhuizen  | US ITk Strips Technical Weekly | New Module Mounting Bridge Study | [Indico](https://indico.cern.ch/event/643914/#preview:2275009) |
 | 05-26 | Laura Bergsten | US ITk Strips Technical Weekly | Stave Assembly Status Report | [Indico](https://indico.cern.ch/event/641991/contributions/2604601/attachments/1466321/2266978/BNLStaveAssembly5_26v2.pdf) |
 | 05-26 | David Lynn | US ITk Strips Technical Weekly | Stave Assembly and Spacers for Glue | [Indico](https://indico.cern.ch/event/641991/contributions/2604601/attachments/1466321/2266964/BNL_Miscellaneous_1.pdf) |
-| 05-15 | Laura Bergsten | Strip Module Meeting | Stave Assembly Status Report ||
+| 05-15 | Laura Bergsten | Strip Module Meeting - Group Updates | Stave Assembly Status Report | [Indico](https://indico.cern.ch/event/639176/contributions/2590913/attachments/1459878/2254534/BNLStaveAssembly5_15.pdf)|
 | 05-05 | Hannah Herde | US ITk Strips Technical Weekly | Stave Assembly Status Report | [Indico](https://indico.cern.ch/event/633600/contributions/2562351/attachments/1455063/2245428/2017-05-05_HH_USStripsMeeting_StaveAssemblyStatusReport.pdf) |
 | 05-05 | Hannah Herde | US ITk Strips Technical Weekly | Proposal to share strip assembly information via CERNBox | [Indico](https://indico.cern.ch/event/633600/contributions/2582106/subcontributions/228763/attachments/1455069/2246753/2017-05-05_HH_USStripsMeeting_CERNBoxDocumentationProposalv2.pdf) |
 | 05-05 | Gerrit van Nieuwenhuizen | US ITk Strips Technical Weekly | Module Naming Conventions | [Indico](https://indico.cern.ch/event/633600/contributions/2562351/attachments/1455063/2245427/TM-module-labels_2017-05-05.pdf) |
@@ -28,4 +28,4 @@ This page collects links for presentations given on the Stave Assembly
 | 04-07 | Gerrit van Nieuwenhuizen | US ITk Strips Technical Weekly | Module Mounting Progress | [Indico](https://indico.cern.ch/event/630486/#preview:2220825) |
 | 03-27 | Gabriella Sciolla | ATLAS Upgrade Week  | ITk Stave Assembly at BNL - Progress and Plans || 
 | 03-08 | Laura Bergsten | ITk Strip Sensor Meeting | Locating module fiducials and testing precision | [Indico](https://indico.cern.ch/event/617793/contributions/2493186/subcontributions/221551/attachments/1424301/2184177/BNLMar8.pdf) |
-| 01-23 | Hannah Herde | ITk Strip Sensor Meeting | Brandeis: Stave Assembly Status | [Indico](https://indico.cern.ch/event/606242/contributions/2447920/attachments/1400192/2136565/2017-01-23_StripModuleMeeting_Brandeis-BNL_StaveAssemblyReport.pdf) |
+| 01-23 | Hannah Herde | ITk Strip Module Meeting - Group Updates | Brandeis: Stave Assembly Status | [Indico](https://indico.cern.ch/event/606242/contributions/2447920/attachments/1400192/2136565/2017-01-23_StripModuleMeeting_Brandeis-BNL_StaveAssemblyReport.pdf) |
