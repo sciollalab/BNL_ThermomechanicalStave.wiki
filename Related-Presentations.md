@@ -27,5 +27,5 @@ This page collects links for presentations given on the Stave Assembly
 | 04-14 | Gerrit van Nieuwenhuizen | US ITk Strips Technical Weekly | Module Pickup Tool | [Indico](https://indico.cern.ch/event/632349/#preview:2226062) |
 | 04-07 | Gerrit van Nieuwenhuizen | US ITk Strips Technical Weekly | Module Mounting Progress | [Indico](https://indico.cern.ch/event/630486/#preview:2220825) |
 | 03-27 | Gabriella Sciolla | ATLAS Upgrade Week  | ITk Stave Assembly at BNL - Progress and Plans || 
-| 03-08 | Laura Bergsten | ITk Strip Sensor Meeting | Locating module fiducials and testing precision | |
+| 03-08 | Laura Bergsten | ITk Strip Sensor Meeting | Locating module fiducials and testing precision | [Indico](https://indico.cern.ch/event/617793/contributions/2493186/subcontributions/221551/attachments/1424301/2184177/BNLMar8.pdf) |
 | 01-23 | Hannah Herde | ITk Strip Sensor Meeting | Brandeis: Stave Assembly Status | [Indico](https://indico.cern.ch/event/606242/contributions/2447920/attachments/1400192/2136565/2017-01-23_StripModuleMeeting_Brandeis-BNL_StaveAssemblyReport.pdf) |
