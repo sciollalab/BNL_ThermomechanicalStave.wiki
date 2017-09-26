@@ -1,0 +1,2 @@
+## Q: Aerotech libraries will not load in LabVIEW 
+You may have a permissions issue in LabVIEW, locking the .NET libraries and preventing your access. Try this [link](http://digital.ni.com/public.nsf/allkb/4742EB60B64BE22186257BCE0053B8FD) from the National Instruments forum to unlock the libraries.
