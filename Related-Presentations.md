@@ -11,7 +11,7 @@ This page collects links for presentations given on the Stave Assembly
 | 07-14 | Laura Bergsten | US ITk Strips Technical Weekly | TM Stave | [Indico](https://indico.cern.ch/event/653558/contributions/2661295/attachments/1493515/2322672/BergstenStripsJuly14.pdf) |
 | 07-07 | Prajita Bhattarai | US ITk Strips Technical Weekly | The First US Thermomechanical Stave | [Indico](https://indico.cern.ch/event/652140/contributions/2654401/attachments/1490122/2315844/2017-07-07_Bhattarai_US_Strips_Meeting.pdf) |
 | 07-07 | Gerrit van Nieuwenhuizen  | US ITk Strips Technical Weekly | Stave Production | [Indico](https://indico.cern.ch/event/652140/contributions/2654401/attachments/1490122/2315888/20170707_StaveProduction_1.pdf) |
-| 06-26 | Gabriella Sciolla | ATLAS ITk Week | ITk Strip Stave Assembly at BNL - Recent Progress ||
+| 06-26 | Gabriella Sciolla | ATLAS ITk Week | ITk Strip Stave Assembly at BNL - Recent Progress | [Indico](https://indico.cern.ch/event/609081/contributions/2630471/attachments/1483002/2300589/Sciolla-ITkWeek-Jun2017-4.pdf)|
 | 06-16 | Gerrit van Nieuwenhuizen | US ITk Strips Technical Weekly | Checking the new module mounting bridge | [Indico](https://indico.cern.ch/event/647131/#preview:2291312) |
 | 06-09 | Laura Bergsten | US ITk Strips Technical Weekly | Stave Assembly - Thermomechanical Stave Progress Report | [Indico](https://indico.cern.ch/event/645557/contributions/2621167/attachments/1474152/2282427/StripsMeetingJune9.pdf) |
 | 06-02 | Laura Bergsten | US ITk Strips Technical Weekly | Stave Assembly Status Report | [Indico](https://indico.cern.ch/event/643914/contributions/2613491/attachments/1470387/2275023/June2StavesUpdate.pdf) |
@@ -26,6 +26,6 @@ This page collects links for presentations given on the Stave Assembly
 | 04-21 | Gerrit van Nieuwenhuizen | US ITk Strips Technical Weekly | Module Mounting Bridge (continued) | [Indico](https://indico.cern.ch/event/633598/#preview:2231106) |
 | 04-14 | Gerrit van Nieuwenhuizen | US ITk Strips Technical Weekly | Module Pickup Tool | [Indico](https://indico.cern.ch/event/632349/#preview:2226062) |
 | 04-07 | Gerrit van Nieuwenhuizen | US ITk Strips Technical Weekly | Module Mounting Progress | [Indico](https://indico.cern.ch/event/630486/#preview:2220825) |
-| 03-27 | Gabriella Sciolla | ATLAS Upgrade Week  | ITk Stave Assembly at BNL - Progress and Plans || 
+| 03-27 | Gabriella Sciolla | ATLAS Upgrade Week  | ITk Stave Assembly at BNL - Progress and Plans | [Indico](https://indico.cern.ch/event/625347/contributions/2525259/attachments/1434063/2204343/Sciolla-Brandeis-UpgradeWeek-Mar2017-v3.pdf)| 
 | 03-08 | Laura Bergsten | ITk Strip Sensor Meeting | Locating module fiducials and testing precision | [Indico](https://indico.cern.ch/event/617793/contributions/2493186/subcontributions/221551/attachments/1424301/2184177/BNLMar8.pdf) |
 | 01-23 | Hannah Herde | ITk Strip Module Meeting - Group Updates | Brandeis: Stave Assembly Status | [Indico](https://indico.cern.ch/event/606242/contributions/2447920/attachments/1400192/2136565/2017-01-23_StripModuleMeeting_Brandeis-BNL_StaveAssemblyReport.pdf) |
