@@ -5,8 +5,10 @@ This page collects links for presentations given on the Stave Assembly
 | Date | Presenter | Meeting | Topic | Link |
 |------|-----------|---------|-------|------|
 | 09-12 | Hannah Herde | Tufts HEP Seminar Series | Building ATLAS' Inner Tracker - A Silicon Detector for the High Luminosity LHC Era | [Tufts](http://as.tufts.edu/physics/sites/all/themes/asbase/assets/documents/seminarHEP2017sep12Herde.pdf) |
+| 08-18 | Alessandro Tricoli | US ITk Strips Technical Weekly | First Attempt to Bond a Stave | [Indico](https://indico.cern.ch/event/660318/contributions/2693598/attachments/1510006/2354368/Tricoli_Stave_Bonding_18Aug2017.pdf) |
 | 07-27 | Laura Bergsten | US ATLAS Workshop | ATLAS ITk Stave Assembly - Building and Testing the first Prototypes at Brookhaven National Laboratory | [Indico](https://indico.cern.ch/event/631514/contributions/2663245/attachments/1500281/2336217/BergstenUSATLASWorkshopJuly.pdf) |
-| 07-27 | Laura Bergsten| US ITk Strips Technical Weekly | Stave Assembly Status Report || 
+| 07-21 | Laura Bergsten | US ITk Strips Technical Weekly | Stave Assembly Status Report | [Indico](https://indico.cern.ch/event/655142/contributions/2668224/attachments/1497132/2329956/July21StavesUpdate.pdf) |
+| 07-14 | Laura Bergsten | US ITk Strips Technical Weekly | TM Stave | [Indico](https://indico.cern.ch/event/653558/contributions/2661295/attachments/1493515/2322672/BergstenStripsJuly14.pdf) |
 | 07-07 | Prajita Bhattarai | US ITk Strips Technical Weekly | The First US Thermomechanical Stave | [Indico](https://indico.cern.ch/event/652140/contributions/2654401/attachments/1490122/2315844/2017-07-07_Bhattarai_US_Strips_Meeting.pdf) |
 | 07-07 | Gerrit van Nieuwenhuizen  | US ITk Strips Technical Weekly | Stave Production | [Indico](https://indico.cern.ch/event/652140/contributions/2654401/attachments/1490122/2315888/20170707_StaveProduction_1.pdf) |
 | 06-26 | Gabriella Sciolla | ATLAS ITk Week | ITk Strip Stave Assembly at BNL - Recent Progress ||
