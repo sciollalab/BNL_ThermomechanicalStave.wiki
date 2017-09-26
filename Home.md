@@ -22,7 +22,7 @@ NB - Code will run LV2016 and later. Development is not backwards compatible - m
 - LabVIEW Interface for Arduino 2.2.0.79 (through NI Package Manager)
 
 **BNL Hardware:**
-- Camera: Basler ac3800-um, connected to Aerotech server computer via USB3.0 
+- Camera: Basler ac3800-um, connected to Aerotech server computer via USB3.0. Camera system documented further in this [issue](https://github.com/sciollalab/BNL_ThermomechanicalStave/issues/58). 
 - XYZ stage: [Aerotech Pro225LM](http://www.aerotechmotioncontrol.com/ftp/pwpsoftware/manuals_helpfiles/Mechanical/Stages%20Tables%20and%20Slides/PRO225LM.pdf)
 - Arduino-mediated circuitry for illumination (primary and spotlight LEDs) and room temperature monitoring (thermistor circuit). Details on the circuit available [here](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Documentation/ArduinoControl--Lights_TempMonitoring). Coordinating code available [here](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Utils/Lighting_and_Temperature/ArduinoLT-LightSwitches_and_TemperatureMonitoring). Arduino controls operate through the _LabVIEW Interface for Arduino_ and require that the Arduino be loaded with the **LIFA_Base** software so that it understands that it will be controlled from LabVIEW. The LIFA_Base software is found in your LabVIEW install's "vi.lib" directory ({LabVIEW-PATH}/vi.lib/LabVIEW Interface for Arduino/Firmware/LIFA_Base), once you've installed the _LabVIEW Interface for Arduino_.
 
