@@ -1,4 +1,4 @@
-This page collects links for presentations given on the Stave Assembly 
+This page collects links for presentations given on the Brandeis-BNL Stave Assembly.
 
 ## 2017
 
