@@ -4,6 +4,10 @@ This page collects links for presentations given on the Brandeis-BNL Stave Assem
 
 | Date | Presenter | Meeting | Topic | Link |
 |------|-----------|---------|-------|------|
+| 11-16 | Prajita Bhattarai | US ITk Strips Technical Weekly | Stave Assembly Status Report | [Indico](https://indico.cern.ch/event/681236/contributions/2791446/attachments/1560249/2455949/BNLStatus_11_15.pdf) | 
+| 11-14 | Hannah Herde | ATLAS Upgrade Week | US Stave Module Loading | [Main slides](https://indico.cern.ch/event/676643/contributions/2780488/attachments/1557808/2450747/HH_AUW_November2017-MainSlides.pdf)/ [Indico event](https://indico.cern.ch/event/676643/) |
+| 11-03 | Laura Bergsten | US ITk Strips Technical Weekly | Stave Assembly Status Report | [Indico](https://indico.cern.ch/event/678154/contributions/2777426/attachments/1552606/2440000/BergstenStripsNov3.pdf) |
+| 10-06 | Prajita Bhattarai | US ITk Strips Technical Weekly | Locking point mount measurements and status report | [Indico](https://indico.cern.ch/event/671437/contributions/2746472/attachments/1536944/2408242/ITkStaves10_6Slide.pdf) |
 | 09-12 | Hannah Herde | Tufts HEP Seminar Series | Building ATLAS' Inner Tracker - A Silicon Detector for the High Luminosity LHC Era | [Tufts](http://as.tufts.edu/physics/sites/all/themes/asbase/assets/documents/seminarHEP2017sep12Herde.pdf) |
 | 08-18 | Alessandro Tricoli | US ITk Strips Technical Weekly | First Attempt to Bond a Stave | [Indico](https://indico.cern.ch/event/660318/contributions/2693598/attachments/1510006/2354368/Tricoli_Stave_Bonding_18Aug2017.pdf) |
 | 07-27 | Laura Bergsten | US ATLAS Workshop | ATLAS ITk Stave Assembly - Building and Testing the first Prototypes at Brookhaven National Laboratory | [Indico](https://indico.cern.ch/event/631514/contributions/2663245/attachments/1500281/2336217/BergstenUSATLASWorkshopJuly.pdf) |
