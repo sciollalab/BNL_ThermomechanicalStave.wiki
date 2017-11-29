@@ -6,3 +6,4 @@
 * [Module Placement](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Module-Placement-with-%22Visualize-Module-Placement%22-(VMP))
 * [Preliminary Results](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Thermomechanical-Stave-Results)
 * [Standalone Tools](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Standalone-Tools)
+* [Infrared Testing and Measurements](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Infrared-Measurements-and-Testing)
