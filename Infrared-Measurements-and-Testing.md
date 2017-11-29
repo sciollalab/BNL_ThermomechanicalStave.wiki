@@ -12,6 +12,6 @@ We aim to make thermal maps of the our first thermomechanical prototype in order
 --
 
 ## Next Sections 
-Follow the links for more information on [IR Camera Calibrations](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Determine-Camera-Height-v1) and [TM Prototype Measurements](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Determine-Camera-Height-v1)
+Follow the links for more information on [IR Camera Calibrations](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/IR-Camera-Calibrations) and [TM Prototype Measurements](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/TM-Prototype-Measurements)
 
 
