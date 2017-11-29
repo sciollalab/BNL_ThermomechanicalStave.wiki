@@ -1,1 +1,9 @@
-Infrarred
+Primary author: Laura Bergsten (lbergsten@brandeis.edu)
+
+## Motivation
+![Motivation]
+We aim to make thermal maps of the our first thermomechanical prototype in order to visualize the heat load across the stave when modules are powered on at different voltages. Here we use chemical coolant flowing through the stave and an IR camera hovering above to create thermal measurements.  This page includes both testing of our IR set-up and measurements of our TM prototype. Calibrations include measurements on simulated black bodies and an empty stave core and some details on how we used these to create a cohesive plan for calibrating our system. TM prototype measurements will be updated as progress is made.
+---
+![VMP](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/1_ModulePlacement/BuildTMStave_ModulePlacement.040.jpeg?raw=true)
+
+![Construction](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/1_ModulePlacement/BuildTMStave_ModulePlacement.041.jpeg?raw=true)
