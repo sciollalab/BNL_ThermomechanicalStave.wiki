@@ -8,7 +8,6 @@ We aim to make thermal maps of the our first thermomechanical prototype in order
 ---
 
 ## IR Camera Set-up
-![Vignette with crosshairs from the Detect Brightness Maximum VI](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/0_Calibration/Camera/VignettingAnalysisCentre.PNG?raw=true)
 
 --
 
