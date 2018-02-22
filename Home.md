@@ -13,6 +13,8 @@ Code built on LabVIEW 2016.
 
 NB - Code will run LV2016 and later. Development is not backwards compatible - meaning development in LV2017 will not compile on a computer running LV2016. Your system must have a release of LV at least as recent as the release in which the code was written. 
 
+A full list of our related presentations is available [here](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Related-Presentations).
+
 ## Required LabVIEW software packages
 
 - LabVIEW Full Development System
