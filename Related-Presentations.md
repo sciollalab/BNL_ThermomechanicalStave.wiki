@@ -1,4 +1,8 @@
 This page collects links for presentations given on the Brandeis-BNL Stave Assembly.
+## 2018 
+| Date | Presenter | Meeting | Topic | Link | 
+|------|-----------|---------|-------|------|
+| 02-14 | Hannah Herde | ATLAS Inner Tracker Week | Stave Loading and Thermal Testing | [Indico]( https://indico.cern.ch/event/694189/contributions/2887766/attachments/1600307/2536951/HH_ITkWeek_February2018.pdf) | 
 
 ## 2017
 
