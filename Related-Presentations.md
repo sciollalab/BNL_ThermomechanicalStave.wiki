@@ -2,12 +2,20 @@ This page collects links for presentations given on the Brandeis-BNL Stave Assem
 ## 2018 
 | Date | Presenter | Meeting | Topic | Link | 
 |------|-----------|---------|-------|------|
-| 02-14 | Hannah Herde | ATLAS Inner Tracker Week | Stave Loading and Thermal Testing | [Indico]( https://indico.cern.ch/event/694189/contributions/2887766/attachments/1600307/2536951/HH_ITkWeek_February2018.pdf) | 
-
+| 02-23 | Laura Bergsten | US ITk Strips Technical Weekly | Stave Assembly Status Report- TM Measurements | [Indico](https://indico.cern.ch/event/707957/contributions/2906067/attachments/1606219/2548523/BergstenStripsFeb23.pdf) |
+| 02-14 | Hannah Herde | ATLAS Inner Tracker Week | Stave Loading and Thermal Testing | [Indico]( https://indico.cern.ch/event/694189/contributions/2887766/attachments/1600307/2536951/HH_ITkWeek_February2018.pdf) |
+| 02-02 | Laura Bergsten | US ITk Strips Technical Weekly | Stave Assembly Status Report- TM Measurements | [Indico](https://indico.cern.ch/event/694115/contributions/2847226/attachments/1594528/2524824/BergstenStripsFeb2.pdf) | 
+| 01-26 | Prajita Bhattarai | US ITk Strips Technical Weekly | Stave Assembly Status Report- TM Measurements | [Indico](https://indico.cern.ch/event/694114/contributions/2847218/attachments/1590586/2516972/StripMeeting1_26_Autosaved.pdf) |
+| 01-19 | Laura Bergsten | US ITk Strips Technical Weekly | Stave Assembly Status Report- TM Measurements | [Indico](https://indico.cern.ch/event/694113/contributions/2847210/attachments/1586304/2508268/BergstenStripsJan19.pdf) |
+| 01-12 | Prajita Bhattarai | US ITk Strips Technical Weekly | Stave Assembly Status Report- Impedance Maps | [Indico](https://indico.cern.ch/event/694112/contributions/2847202/attachments/1582227/2500709/StripMeeting01_12.pdf) |
+| 01-05 | Laura Bergsten | US ITk Strips Technical Weekly | Stave Assembly Status Report | [Indico](https://indico.cern.ch/event/690477/contributions/2834876/attachments/1579400/2495295/BNLStaveAssembly_StripsReport_1_5.pdf) |
 ## 2017
 
 | Date | Presenter | Meeting | Topic | Link |
 |------|-----------|---------|-------|------|
+| 12-15 | Laura Bergsten | US ITk Strips Technical Weekly | Stave Assembly Status Report | [Indico](https://indico.cern.ch/event/685831/contributions/2813188/attachments/1572613/2481878/StripMeeting12_08Bhattarai_2.pdf) |
+| 12-08 | Prajita Bhattarai | US ITk Strips Technical Weekly | Stave Assembly Status Report | [Indico](https://indico.cern.ch/event/685831/contributions/2813188/attachments/1572613/2481878/StripMeeting12_08Bhattarai_2.pdf) | 
+| 12-01 | Laura Bergsten | US ITk Strips Technical Weekly | Stave Assembly Status Report | [Indico](https://indico.cern.ch/event/685200/contributions/2809823/attachments/1569052/2474158/BNLStaveAssembly_StripsReport_12_1.pdf) | 
 | 11-16 | Prajita Bhattarai | US ITk Strips Technical Weekly | Stave Assembly Status Report | [Indico](https://indico.cern.ch/event/681236/contributions/2791446/attachments/1560249/2455949/BNLStatus_11_15.pdf) | 
 | 11-14 | Hannah Herde | ATLAS Upgrade Week | US Stave Module Loading | [Main slides](https://indico.cern.ch/event/676643/contributions/2780488/attachments/1557808/2450747/HH_AUW_November2017-MainSlides.pdf)/ [Indico event](https://indico.cern.ch/event/676643/) |
 | 11-03 | Laura Bergsten | US ITk Strips Technical Weekly | Stave Assembly Status Report | [Indico](https://indico.cern.ch/event/678154/contributions/2777426/attachments/1552606/2440000/BergstenStripsNov3.pdf) |
