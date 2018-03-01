@@ -8,7 +8,7 @@ We aim to make thermal maps of the our first thermomechanical prototype in order
 ---
 
 ## IR Camera Set-up
-
+![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/CameraCalib1.PNG?raw=true)
 --
 
 ## Next Sections 
