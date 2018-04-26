@@ -2,6 +2,10 @@ This page collects links for presentations given on the Brandeis-BNL Stave Assem
 ## 2018 
 | Date | Presenter | Meeting | Topic | Link | 
 |------|-----------|---------|-------|------|
+| 04-06 | Laura Bergsten | US ITk Strips Technical Weekly | Stave Assembly Status Report- TM measurements + Electrical stavelet | [Indico](https://indico.cern.ch/event/719787/contributions/2958803/attachments/1628607/2594729/BergstenStripsApr6.pdf) |
+| 03-28 | Laura Bergsten | Local Support cores and module loading meeting | Tooling Pin Update + Black Painted Module | [Indico](https://indico.cern.ch/event/714155/contributions/2948736/attachments/1624855/2587080/ModuleLoadingMeeting03_28.pdf) |
+| 03-09 | Laura Bergsten | US ITk Strips Technical Weekly | Stave Assembly Status Report- Tooling Pin Update | [Indico](https://indico.cern.ch/event/707959/contributions/2906083/attachments/1614807/2565876/BergstenStripsMar9.pdf) |
+| 03-02 | Prajita Bhattarai | US ITk Strips Technical Weekly | Stave Assembly Status Report- FEA Comparison | [Indico](https://indico.cern.ch/event/707958/contributions/2906075/attachments/1610496/2557085/StripsMeeting0302.pdf) |
 | 02-23 | Laura Bergsten | US ITk Strips Technical Weekly | Stave Assembly Status Report- TM Measurements | [Indico](https://indico.cern.ch/event/707957/contributions/2906067/attachments/1606219/2548523/BergstenStripsFeb23.pdf) |
 | 02-14 | Hannah Herde | ATLAS Inner Tracker Week | Stave Loading and Thermal Testing | [Indico]( https://indico.cern.ch/event/694189/contributions/2887766/attachments/1600307/2536951/HH_ITkWeek_February2018.pdf) |
 | 02-05 | Laura Bergsten + Prajita Bhattarai | Impedance Map Discussion | Impedance + TM Measurements | [Indico](https://indico.cern.ch/event/699527/contributions/2869041/attachments/1595186/2526169/TMStaveFirstMeasurements.pdf) + [Indico](https://indico.cern.ch/event/699527/contributions/2869040/attachments/1593141/2526193/ThermalImpedance_1.pdf) | 
