@@ -2,6 +2,7 @@ This page collects links for presentations given on the Brandeis-BNL Stave Assem
 ## 2018 
 | Date | Presenter | Meeting | Topic | Link | 
 |------|-----------|---------|-------|------|
+| 04-17 | Hannah Herde | ATLAS Upgrade Week | Progress on US TM Stave | [Indico](https://indico.cern.ch/event/718642/contributions/2955717/attachments/1634480/2607585/HH_AUW_April2018.pdf) |
 | 04-06 | Laura Bergsten | US ITk Strips Technical Weekly | Stave Assembly Status Report- TM measurements + Electrical stavelet | [Indico](https://indico.cern.ch/event/719787/contributions/2958803/attachments/1628607/2594729/BergstenStripsApr6.pdf) |
 | 03-28 | Laura Bergsten | Local Support cores and module loading meeting | Tooling Pin Update + Black Painted Module | [Indico](https://indico.cern.ch/event/714155/contributions/2948736/attachments/1624855/2587080/ModuleLoadingMeeting03_28.pdf) |
 | 03-09 | Laura Bergsten | US ITk Strips Technical Weekly | Stave Assembly Status Report- Tooling Pin Update | [Indico](https://indico.cern.ch/event/707959/contributions/2906083/attachments/1614807/2565876/BergstenStripsMar9.pdf) |
