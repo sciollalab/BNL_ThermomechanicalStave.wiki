@@ -7,18 +7,18 @@ The thermal impedance of stave core at different temperatures is expected to be 
 
 ---
 ## Thermal Impedance Map
-![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/ThermalImpedance/Slide1a.PNG?raw=true)
+![](https://github.com/sciollalab/BNL_ThermomechanicalStave/tree/master/Documentation/figures/ThermalImpedance/Slide1a.PNG? raw=true)
 --
-![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/ThermalImpedance/Slide2.PNG?raw=true)
+![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/ThermalImpedance/Slide2.PNG? raw=true)
 --
-![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/ThermalImpedance/Slide3.PNG?raw=true)
+![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/ThermalImpedance/Slide3.PNG? raw=true)
 --
-![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/ThermalImpedance/Slide4.PNG?raw=true)
+![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/ThermalImpedance/Slide4.PNG? raw=true)
 --
-![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/ThermalImpedance/Slide5.PNG?raw=true)
+![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/ThermalImpedance/Slide5.PNG? raw=true)
 --
-![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/ThermalImpedance/Slide6.PNG?raw=true)
+![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/ThermalImpedance/Slide6.PNG? raw=true)
 --
-![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/ThermalImpedance/Slide7.PNG?raw=true)
+![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/ThermalImpedance/Slide7.PNG? raw=true)
 
 
