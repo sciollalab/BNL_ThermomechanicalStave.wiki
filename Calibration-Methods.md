@@ -1,3 +1,5 @@
+#Primary Author: Laura Bergsten (lbergsten@brandeis.edu) and Hannah Herde (hherde@brandeis.edu)
+
 ## XYZ stage calibration
 The stage auto-calibrates, as long as you run the "homing" cycle the each time you turn on the stage controller and camera. Aerotech has many resources on the homing cycles and its consequences [here](http://blog.aerotechmotioncontrol.com/tag/homing/). Each axis tracks out to its mechanical stop and then back to its centre. Axes must be enabled in order to move. While it is possible to disable the axis after each move completes, this is not recommended. Disabling an axis halts the current flow to that axis, allowing it to float freely and thus casting doubt on the stage's true position. It is important to note that we can still read out accurately the stage's position while the axis is disabled; that position will just change in time based on environmental factors, as shown in the plot. 
 ![Enabling axes stops them from wandering due to environmental factors.](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/0_Calibration/XYZStage/X-axis-stage-enable-disable.png?raw=true)
@@ -30,3 +32,5 @@ The camera's vignette allows us to assess the optical axis' alignment quality, s
 ---
 ## Stave-stage basis calibration 
 Calibrating the stave-stage basis transformation requires that we determine the stave's origin in XYZ stage coordinates and the angle of the stave with respect to the stage's x axis. The approach consists of locating several characteristics of the stave along a line (either locking points or bus tape fiducial circles), and running a fit to those positions to determine the origin and angle. 
+![Stave to Stave 1](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/StageStave1.PNG?raw=true)
+![Stage to Stave 3](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/StageStave3.PNG?raw=true)
