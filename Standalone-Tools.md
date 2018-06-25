@@ -6,7 +6,7 @@ This tool takes in a previous full calibration (file called Calibration.ini) and
 ***
 
 ## VMP_TestStand
-This tool allows one to run module placement without re-running a full calibration. It requires inputs including paths to the virtualstave.csv file to use and to where to save results as well as fiducial marks used. Extremely useful during module placement (one calibration/day then multiple modules placed.
+This tool allows one to run module placement without re-running a full calibration. It requires inputs including paths to the virtualstave.csv file to use and to where to save results as well as fiducial marks used. Extremely useful during module placement (one calibration/day then multiple modules placed).
 ***
 
 ## visuallyInspectPositionListResults3
