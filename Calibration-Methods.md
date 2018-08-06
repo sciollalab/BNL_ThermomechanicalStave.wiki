@@ -6,7 +6,9 @@ The stage auto-calibrates, as long as you run the "homing" cycle the each time y
 
 
 ## Temperature Calibrations
+Single target position measurements that were done overnight presented temperature dependence. In particular, the y position is dependent on the temperature of the invar and the granite table. The conclusion is this dependence will not significantly undermine the mounting stability during production. However, the following documentation will present a feasible correction for this temperature dependence using the temperature of the invar and the granite table.
 ![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/Stability1.PNG)
+![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/stability1.PNG)
 ![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/Stability2.PNG)
 ![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/Stability3.PNG)
 ![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/Stability4.PNG)
