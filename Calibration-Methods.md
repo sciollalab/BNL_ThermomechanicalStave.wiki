@@ -12,8 +12,7 @@ Single target position measurements that were done overnight presented temperatu
 ![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/Stability2.PNG)
 ![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/stability2.png)
 ![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/Stability3.PNG)
-
----
+![](https://github.com/sciollalab/BNL_ThermomechanicalStave/blob/master/Documentation/figures/stability3.png)
 
 ## Camera calibration 
 Camera calibration consists of three stages: 
