@@ -1,6 +1,6 @@
 # BNL_ThermomechanicalStave
 ## LabVIEW code for the ATLAS ITk thermomechanical stave assembly at Brookhaven National Lab
-Authors: L. Bergsten, P. Bhattarai, A. Garcia, H. Herde, R. Liu, C. Nicoloff, G. Sciolla, N. Wheeler
+Authors: L. Bergsten, P. Bhattarai, A. Garcia, H. Herde, R. Liu, C. Nicoloff, Z. Schillaci, G. Sciolla, N. Wheeler
 
 
 ---
