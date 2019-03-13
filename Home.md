@@ -1,7 +1,6 @@
 # BNL_ThermomechanicalStave
-## LabVIEW code for the ATLAS ITk thermomechanical stave assembly at Brookhaven National Lab
+## LabVIEW code for the ATLAS ITk Barrel Strip stave loading at Brookhaven National Lab
 Authors: L. Bergsten, P. Bhattarai, A. Garcia, H. Herde, R. Liu, C. Nicoloff, Z. Schillaci, G. Sciolla, N. Wheeler
-
 
 ---
 
@@ -12,6 +11,9 @@ The purpose of this LabVIEW code is to assemble staves from their constituent st
 Code built on LabVIEW 2016.
 
 NB - Code will run LV2016 and later. Development is not backwards compatible - meaning development in LV2017 will not compile on a computer running LV2016. Your system must have a release of LV at least as recent as the release in which the code was written. 
+
+A practical user manual for operating all aspects of calibration and module loading is available [here]
+(https://docs.google.com/document/d/1z4PS4U6KMr4Eu73mK92u8_QIj8BMCr4vWT1mxv7MIY8/edit?usp=sharing).
 
 A full list of our related presentations is available [here](https://github.com/sciollalab/BNL_ThermomechanicalStave/wiki/Related-Presentations).
 
