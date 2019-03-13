@@ -4,7 +4,7 @@ Authors: L. Bergsten, P. Bhattarai, A. Garcia, H. Herde, R. Liu, C. Nicoloff, Z.
 
 ---
 
-**A practical user guide for operating all aspects of calibration and module loading is available [here](https://docs.google.com/document/d/1z4PS4U6KMr4Eu73mK92u8_QIj8BMCr4vWT1mxv7MIY8/edit?usp=sharing). This also includes an overview of the software hierarchy, detailing the function of the main VIs.**
+**A practical user guide for operating all aspects of calibration and module loading is available [here](https://docs.google.com/document/d/1z4PS4U6KMr4Eu73mK92u8_QIj8BMCr4vWT1mxv7MIY8/edit?usp=sharing). This also includes an overview of the software hierarchy, detailing the functions of the main VIs and SubVIs.**
 
 Welcome to the BNL_ThermomechanicalStave wiki! This is one of several documentation approaches. Please note that the code itself is connected to this wiki through the "Detailed Help" feature in some of the custom VIs' _Context Help_.
 
