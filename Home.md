@@ -2,6 +2,8 @@
 ## LabVIEW code for the ATLAS ITk Barrel Strip stave loading at Brookhaven National Lab
 Authors: L. Bergsten, P. Bhattarai, A. Garcia, H. Herde, R. Liu, C. Nicoloff, Z. Schillaci, G. Sciolla, N. Wheeler
 
+## Package extended for stave loading at Rutherford Appleton Lab, March 2019 
+Authors: J. Dopke, H. Herde, S. Zambito
 ---
 
 **A practical user guide for operating all aspects of calibration and module loading is available [here](https://docs.google.com/document/d/1z4PS4U6KMr4Eu73mK92u8_QIj8BMCr4vWT1mxv7MIY8/edit?usp=sharing). This also includes an overview of the software hierarchy, detailing the functions of the main VIs and SubVIs.**
