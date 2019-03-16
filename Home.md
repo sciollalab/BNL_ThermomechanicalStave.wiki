@@ -1,5 +1,8 @@
 # BNL_ThermomechanicalStave
-Checkout this Wiki with Git using "git clone https://github.com/sciollalab/BNL_ThermomechanicalStave.wiki.git" 
+
+This repository is mirrored https://gitlab.cern.ch/atlas-innertracker-strips-moduleloading/module-loading-codebases/stave-loading, including its wiki pages. 
+
+Checkout this Wiki with Git using "git clone https://github.com/sciollalab/BNL_ThermomechanicalStave.wiki.git"
 
 ## LabVIEW code for the ATLAS ITk Barrel Strip stave loading at Brookhaven National Lab
 Authors: L. Bergsten, P. Bhattarai, A. Garcia, H. Herde, R. Liu, C. Nicoloff, Z. Schillaci, G. Sciolla, N. Wheeler
